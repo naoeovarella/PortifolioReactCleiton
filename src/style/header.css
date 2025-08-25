@@ -1,0 +1,29 @@
+header {
+    background: linear-gradient(90deg, #ea00ff 0%, #000000 100%);
+    color: #fff;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+header nav a:hover {
+    color: #ffe082;
+}
